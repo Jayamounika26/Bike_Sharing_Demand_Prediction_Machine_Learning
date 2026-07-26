@@ -8,12 +8,15 @@ Bike Sharing Demand Prediction is a Machine Learning project that predicts the n
 
 ## 🎯 Objectives
 
-- Analyze the Bike Sharing dataset.
-- Perform data preprocessing and feature engineering.
-- Explore relationships between different features using visualizations.
-- Build a Linear Regression model.
-- Select important features using Recursive Feature Elimination (RFE).
-- Evaluate model performance using statistical and machine learning metrics.
+## 🎯 Objectives
+
+- Analyze the Bike Sharing dataset to understand rental demand patterns.
+- Perform data preprocessing, data cleaning, and feature engineering.
+- Conduct Exploratory Data Analysis (EDA) to identify relationships between features using visualizations.
+- Build a Linear Regression model for predicting bike rental demand.
+- Apply Recursive Feature Elimination (RFE) to select important features.
+- Perform statistical analysis using OLS Regression.
+- Evaluate model performance using R² Score, MAE, RMSE, and residual analysis.
 
 ---
 
