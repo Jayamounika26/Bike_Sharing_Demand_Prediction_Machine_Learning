@@ -32,15 +32,14 @@ Bike Sharing Demand Prediction is a Machine Learning project that predicts the n
 
 ## 📂 Dataset
 
-This project uses the **Bike Sharing Dataset**, which contains hourly bike rental records along with weather, seasonal, and time-related information. The dataset is widely used for regression and demand prediction tasks in Machine Learning.
+This project uses the Bike Sharing Dataset, which contains hourly bike rental records along with weather, seasonal, and time-related information.
 
 **Dataset Name:** Bike Sharing Dataset
 
-**Dataset Source:** UCI Machine Learning Repository
+**Original Dataset Source:**  
+https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset
 
-**Dataset Link:** https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset
-
-**Dataset File Used:** `hour.csv`
+**Dataset File Used:** [hour.csv](hour.csv)
 
 **Number of Records:** 17,379
 
@@ -49,7 +48,6 @@ This project uses the **Bike Sharing Dataset**, which contains hourly bike renta
 **Target Variable:** `cnt`
 
 ---
-
 ## 📊 Dataset Features
 
 - Season
