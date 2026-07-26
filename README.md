@@ -8,8 +8,6 @@ Bike Sharing Demand Prediction is a Machine Learning project that predicts the n
 
 ## 🎯 Objectives
 
-## 🎯 Objectives
-
 - Analyze the Bike Sharing dataset to understand rental demand patterns.
 - Perform data preprocessing, data cleaning, and feature engineering.
 - Conduct Exploratory Data Analysis (EDA) to identify relationships between features using visualizations.
